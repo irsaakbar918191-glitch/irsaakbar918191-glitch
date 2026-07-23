@@ -1,5 +1,4 @@
 # 💫 About Me:
-# 💫 About Me:
 I'm a 4th-semester BS Artificial Intelligence student passionate about turning data into intelligent, real-world solutions. Currently mastering Data Structures, Computer Networks, Artificial Intelligence, Machine Learning, Software Engineering, COAL, and Information Security.
 <br>
 🎓 **Current Role:** Generative AI Intern @ Internee.pk
